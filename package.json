@@ -4,9 +4,9 @@
   "description": "Digital Prescription & Patient Records System Backend",
   "main": "dist/server.js",
   "scripts": {
-    "start": "node dist/server.js",
-    "dev": "nodemon src/server.ts",
-    "build": "tsc",
+    "start": "node init && node dist/server.js",
+    "dev": "node init && nodemon src/server.ts",
+    "build": "node init && tsc",
     "lint": "eslint . --ext .ts,.js,.mts,.mjs",
     "lint:fix": "eslint . --ext .ts,.js,.mts,.mjs --fix",
     "db:migrate": "sequelize-cli db:migrate",
