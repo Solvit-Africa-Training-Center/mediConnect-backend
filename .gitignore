@@ -15,8 +15,6 @@ htmlcov/
 .coverage.*
 
 # Environment variables
-.env
-.env.local
 
 # Logs
 *.log
@@ -28,5 +26,5 @@ htmlcov/
 Thumbs.db
 
 # Editor directories
-.vscode/
 .idea/
+config.bat
